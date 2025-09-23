@@ -38,6 +38,8 @@ A 2D platformer game built with Python and the `SimpleGUICS2Pygame` library. The
 *   **Spacebar:** Jump
 *   **X Key:** Attack
 *   **C Key:** Toggle collision hitboxes
+![hitbox](https://github.com/user-attachments/assets/d5913909-589c-41d0-abda-77a7d4e487c8)
+
 
 ## Project Structure
 ```
@@ -50,3 +52,4 @@ A 2D platformer game built with Python and the `SimpleGUICS2Pygame` library. The
 └── README.md         # This file
 
 ```
+
