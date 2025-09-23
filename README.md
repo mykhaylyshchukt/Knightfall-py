@@ -1,5 +1,7 @@
 # 2D Platformer Game
 
+![game](https://github.com/user-attachments/assets/e8cebadb-1f9e-4f02-913f-604454613de4)
+
 A 2D platformer game built with Python and the `SimpleGUICS2Pygame` library. The player navigates through various levels, jumping on platforms, avoiding enemies, and collecting items.
 
 ## Features
@@ -46,4 +48,5 @@ A 2D platformer game built with Python and the `SimpleGUICS2Pygame` library. The
 ├── requirements.txt  # Project dependencies
 ├── LICENSE           # MIT License
 └── README.md         # This file
+
 ```
